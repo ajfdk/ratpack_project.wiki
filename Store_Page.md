@@ -1,6 +1,6 @@
 Consists of screen_b.dart and uses variables and objects from the item_widget, item_model, and the player_guest.
 The purposes of the store page are as follows:
-* allow for the purchase of selected items in the page
+* Allow for the purchase of selected items in the page
 * Edit the inventory of the player upon successful purchase with the items or reject the purchase depending on the players points vs the carts total cost.
 
 This file creates a store page consisting of a double variable to track the carts total cost (cartCost), a localized points variable the uses the points of the player_guest (pointsShop), and a list of ShopItem objects from the item_model.
