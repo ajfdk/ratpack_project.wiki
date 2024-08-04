@@ -8,7 +8,7 @@ This file creates a store page consisting of a double variable to track the cart
 A purchase button is placed underneath the displayed list of shop items on the screen along with a point counter. When clicked, the purchase will either accept or reject depending on the points remaining. If there are not enough, it displays an AlertDialog popup to inform the user of the rejected purchase and reason. If accepted, the purchase will do the following:
 * Add up the price of all the currently selected items on the screen (According to the _selectedItems variable from item_widget).
 * Convert the ShopItems to new objects from the item_model class according to their ShopItem.type value.
-* * ShopItem.type is a variable ranging from 1-3. Arbitrarily, 1 = Food, 2 = Clothes, 3 = Toys.
+* * ShopItem.type is a variable ranging from 1-3. Arbitrarily: 1 = Food, 2 = Clothes, 3 = Toys.
 *  Store the items in corresponding lists according to their object type
 * Decrease the players total points according to the total cartCost.
 
