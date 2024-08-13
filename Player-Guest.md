@@ -1,3 +1,5 @@
+File currently labeled as player_guest
+
 A file that contains the variables of the individual player that are universal to the app.
 Contains:
 * Inventory Lists for the different item_model object types (privatePantry, privateWardrobe, privateToyBox)
