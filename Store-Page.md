@@ -1,3 +1,5 @@
+File is currently labeled as screen_b.
+
 Consists of screen_b.dart and uses variables and objects from the item_widget, item_model, and the player_guest.
 The purposes of the store page are as follows:
 * Allow for the purchase of selected items in the page
