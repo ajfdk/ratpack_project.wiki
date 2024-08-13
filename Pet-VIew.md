@@ -1,4 +1,4 @@
-File currently named as pet_view
+File is currently labeled as pet_view
 
 The purpose of this file is to contain the Flame Game for viewing the pet object.
 
