@@ -1,4 +1,4 @@
-This page is currently labeled as screen_a.
+File is currently labeled as screen_a.
 
 The purpose of this page is as follows:
  * show the clothes that are currently available to the player 
